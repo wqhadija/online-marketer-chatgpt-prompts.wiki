@@ -10,5 +10,8 @@ Best Day with Best Time to Post Online [Visit here to edit](https://www.canva.co
 ## SEO Blog 
 [Write an article fast](https://www.seowebsearch.com/?ref=futuretools.io)
 
+## AI Prompts Idea for Sales & Marketing
+Prompt set-up [Visit here for inspirations](https://app.simplified.com/ai-writer/templates/sales)
+
 ## AI Collections from Art to Gaming
 [What field you are everything is here, over 500+ tools are here](https://www.futuretools.io/?tags=prompt-guides)
