@@ -15,3 +15,6 @@ Prompt set-up
 
 ## AI Collections from Art to Gaming
 [What field you are everything is here, over 500+ tools are here](https://www.futuretools.io/?tags=prompt-guides)
+
+## Prompt in Your Extension
+from [AIRPM](https://chrome.google.com/webstore/detail/aiprm-for-chatgpt/ojnbohmppadfgpejeebfnmnknjdlckgj/related)
