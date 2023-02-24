@@ -8,7 +8,7 @@
 Best Day with Best Time to Post Online [Visit here to edit](https://www.canva.com/design/DAFYKY04XB0/fO8cgnqUc0xtGe_-mZTBhQ/edit?utm_content=DAFYKY04XB0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 ## SEO Blog 
-[Write an article fast](https://www.seowebsearch.com/?ref=futuretools.io)
+[Write an article fast](https://autowrite.app/)
 
 ## AI Prompts Idea for Sales & Marketing
 Prompt set-up 
